@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0E4152">
+<title>新加坡 · 马尔代夫｜2027 寒假 6 天 4 晚</title>
+<meta name="description" content="2027.1.26–2.1 杭州出发 新航联程 新加坡→马尔代夫 6 天 4 晚：行程、新加坡 12 小时转机详细方案、盛泰乐幻影选房、入境申报、行前清单。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E4152'/%3E%3Ccircle cx='44' cy='20' r='8' fill='%23E5B368'/%3E%3Cpath d='M4 44 Q16 34 28 44 T52 44 T80 44 L80 60 L4 60 Z' fill='%235FA8A8'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F2F4F0;
+  --card:#FFFEFA;
+  --ink:#16292E;
+  --muted:#4F6368;
+  --line:#D7E0DD;
+  --deep:#0E4152;
+  --deep-2:#0A3341;
+  --teal:#1D6A6A;
+  --teal-soft:#E0EEEC;
+  --amber:#C47A22;
+  --amber-ink:#8A4F10;
+  --amber-soft:#F7EAD3;
+  --seal:#B4462F;
+  --radius:16px;
+  --font-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Segoe UI",sans-serif;
+  --font-serif:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC","SimSun",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}
+button{font:inherit}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,#12556B 0%,#0E4152 55%,#0A3341 100%);color:#F2EFE4;padding:38px 20px 132px}
+.hero-inner{position:relative;z-index:2;max-width:720px;margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.08em;color:#E7B96F;font-weight:600}
+.hero h1{font-family:var(--font-serif);font-weight:700;font-size:clamp(30px,8vw,42px);line-height:1.18;letter-spacing:.02em;color:#F6F3E7;margin-top:10px;text-wrap:balance}
+.hero h1 .dot{color:#E7B96F;margin:0 .1em}
+.lede{margin-top:10px;font-size:15.5px;color:#CFE0E2}
+.howto{margin-top:4px;font-size:13.5px;color:#C9D6CD}
+.facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts li{font-size:13px;color:#DCE9E6;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);padding:5px 12px;border-radius:999px}
+.weather{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#C9D6CD}
+.weather b{color:#E7B96F;font-weight:600}
+.waves{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:104px;display:block;z-index:1}
+.seal{position:absolute;z-index:3;top:22px;right:18px;background:var(--seal);color:#F6EBDC;font-family:var(--font-serif);font-weight:700;font-size:14px;line-height:1.15;letter-spacing:.12em;padding:7px 5px;border-radius:5px;writing-mode:vertical-rl;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.38);transform:rotate(2.5deg);user-select:none}
+
+/* ---------- Tabs（纯 CSS 单选切换，无 JS 也能用） ---------- */
+.tab-radio{position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0}
+.tabs{position:sticky;top:0;z-index:20;background:rgba(242,244,240,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 8px;padding-top:calc(9px + env(safe-area-inset-top,0px))}
+.tabs-inner{max-width:720px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs-inner::-webkit-scrollbar{display:none}
+.tabs label{flex:1 0 auto;display:flex;align-items:center;justify-content:center;height:44px;padding:0 9px;border-radius:999px;background:transparent;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;user-select:none;-webkit-user-select:none;transition:background-color .15s ease,color .15s ease,transform .1s ease;-webkit-tap-highlight-color:transparent}
+.tabs label:hover{background:var(--teal-soft);color:var(--deep)}
+.tabs label:active{transform:scale(.96)}
+@media (min-width:480px){.tabs label{font-size:15px;padding:0 14px}}
+#r-itin:checked ~ .tabs label[for="r-itin"],
+#r-sin:checked ~ .tabs label[for="r-sin"],
+#r-mv:checked ~ .tabs label[for="r-mv"],
+#r-entry:checked ~ .tabs label[for="r-entry"],
+#r-list:checked ~ .tabs label[for="r-list"],
+#r-tips:checked ~ .tabs label[for="r-tips"]{background:var(--teal);color:#F6F3E8}
+#r-itin:focus-visible ~ .tabs label[for="r-itin"],
+#r-sin:focus-visible ~ .tabs label[for="r-sin"],
+#r-mv:focus-visible ~ .tabs label[for="r-mv"],
+#r-entry:focus-visible ~ .tabs label[for="r-entry"],
+#r-list:focus-visible ~ .tabs label[for="r-list"],
+#r-tips:focus-visible ~ .tabs label[for="r-tips"]{outline:2px solid var(--amber);outline-offset:2px}
+.panel{display:none}
+#r-itin:checked ~ main #panel-itin,
+#r-sin:checked ~ main #panel-sin,
+#r-mv:checked ~ main #panel-mv,
+#r-entry:checked ~ main #panel-entry,
+#r-list:checked ~ main #panel-list,
+#r-tips:checked ~ main #panel-tips{display:block;animation:rise .24s ease-out both}
+
+/* ---------- Layout ---------- */
+main{max-width:720px;margin:0 auto;padding:22px 16px 8px}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.day-head{margin-bottom:18px}
+.day-date{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber-ink);background:var(--amber-soft);padding:3px 11px;border-radius:999px;margin-bottom:9px}
+.day-head h2{font-family:var(--font-serif);font-weight:700;font-size:clamp(22px,5.4vw,28px);line-height:1.28;color:var(--deep);text-wrap:balance}
+.block{margin-bottom:24px}
+.slot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;font-size:15.5px;font-weight:700;color:var(--ink)}
+.slot-chip{flex:none;background:var(--teal);color:#F5F1E4;font-size:12.5px;font-weight:700;letter-spacing:.08em;padding:3px 10px;border-radius:6px}
+.slot small{font-weight:400;color:var(--muted);font-size:13.5px;margin-left:4px}
+.steps{list-style:none}
+.steps li{position:relative;padding-left:18px;margin-bottom:7px;font-size:15.5px;line-height:1.62}
+.steps li::before{content:"";position:absolute;left:4px;top:.66em;width:5px;height:5px;border-radius:50%;background:var(--amber)}
+.steps li b{font-weight:700}
+.places{list-style:none;display:grid;gap:9px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;box-shadow:0 1px 2px rgba(14,65,82,.04)}
+.place.is-pick{border-color:#DFBE86;background:#FCF6E8}
+.place-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.place .name{font-weight:700;font-size:17px;color:var(--deep);line-height:1.35}
+.place .price{flex:none;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.place .what{margin-top:2px;font-size:14.5px;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--teal-soft);color:var(--teal)}
+.tag-star{background:var(--amber-soft);color:var(--amber-ink)}
+.tag-warn{background:#FBEAE5;color:#9C3E26}
+.tag-plain{background:#ECEFF0;color:#4F6368}
+.alt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.alt b{font-weight:600;color:var(--muted)}
+.chip{padding:3px 11px;border-radius:999px;background:var(--card);border:1px dashed #C3CDC0;color:#3D4E47;font-size:13px}
+.subhead{font-family:var(--font-serif);font-weight:700;font-size:21px;color:var(--deep);margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+.subhead:first-child{margin-top:0}
+.subhead::after{content:"";flex:1;height:1px;background:var(--line)}
+.subhead small{font-family:var(--font-sans);font-size:12.5px;font-weight:600;color:var(--amber-ink);background:var(--amber-soft);padding:2px 9px;border-radius:999px}
+.dishes{list-style:none;display:grid;gap:8px}
+.dish{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+.dish b{color:var(--deep);font-size:15px;font-weight:700}
+.dish span{font-size:14px;color:#33454A}
+.info-grid{display:grid;gap:9px}
+@media (min-width:560px){.info-grid{grid-template-columns:1fr 1fr}}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.info h3{font-size:15px;font-weight:700;color:var(--deep);margin-bottom:6px}
+.info ul{list-style:none}
+.info li{position:relative;padding-left:13px;font-size:14px;line-height:1.6;margin-bottom:2px}
+.info li::before{content:"";position:absolute;left:2px;top:.68em;width:4px;height:4px;border-radius:50%;background:var(--teal);opacity:.55}
+.info .num{font-variant-numeric:tabular-nums}
+.tips{list-style:none;display:grid;gap:8px}
+.tips li{position:relative;padding:10px 13px 10px 34px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:14.5px}
+.tips li::before{content:"!";position:absolute;left:12px;top:11px;width:16px;height:16px;border-radius:50%;background:var(--amber-soft);color:var(--amber-ink);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.progress{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.progress .bar{flex:1;height:6px;border-radius:99px;background:#E2E6DD;overflow:hidden}
+.progress i{display:block;height:100%;width:0;border-radius:99px;background:var(--amber);transition:width .25s ease}
+.checklist{list-style:none;display:grid;gap:8px}
+.checklist label{display:flex;gap:12px;align-items:flex-start;padding:11px 13px;min-height:46px;background:var(--card);border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:background-color .15s ease,border-color .15s ease;-webkit-tap-highlight-color:transparent}
+.checklist label:active{background:#F1F3EC}
+.checklist input{width:20px;height:20px;margin-top:2px;accent-color:var(--teal);flex:none;cursor:pointer}
+.checklist .ctext{font-size:15px;line-height:1.55}
+.checklist strong{font-weight:700}
+.checklist em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:2px;line-height:1.55}
+.checklist label:has(input:checked){background:#EFF2EC;border-color:#D2DACB}
+.checklist label:has(input:checked) .ctext{opacity:.6}
+.checklist label:has(input:checked) strong{text-decoration:line-through}
+.foot{max-width:720px;margin:0 auto;padding:14px 16px 46px;font-size:12.5px;color:var(--muted)}
+.foot p{margin-bottom:4px}
+.hero-inner>*{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}
+.hero-inner>*:nth-child(2){animation-delay:.05s}
+.hero-inner>*:nth-child(3){animation-delay:.1s}
+.hero-inner>*:nth-child(4){animation-delay:.14s}
+.hero-inner>*:nth-child(5){animation-delay:.18s}
+.hero-inner>*:nth-child(6){animation-delay:.22s}
+.skip{position:absolute;left:-999px;top:0;z-index:50;background:var(--teal);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;font-size:14px}
+.skip:focus{left:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{
+  .tabs,.waves,.seal,.skip{display:none!important}
+  .hero{background:none!important;color:#000;padding:10px 0 6px}
+  .hero h1,.lede,.howto,.eyebrow,.weather,.facts li{color:#000!important;border-color:#999!important;background:none!important}
+  .panel{display:block!important}
+  body{background:#fff}
+  .place,.info,.dish,.tips li,.checklist label{break-inside:avoid;box-shadow:none}
+  .day-head{margin-top:18px}
+}
+</style>
+</head>
+<body>
+<input class="tab-radio" type="radio" name="tab" id="r-itin" data-tab="itin" checked>
+<input class="tab-radio" type="radio" name="tab" id="r-sin" data-tab="sin">
+<input class="tab-radio" type="radio" name="tab" id="r-mv" data-tab="mv">
+<input class="tab-radio" type="radio" name="tab" id="r-entry" data-tab="entry">
+<input class="tab-radio" type="radio" name="tab" id="r-list" data-tab="list">
+<input class="tab-radio" type="radio" name="tab" id="r-tips" data-tab="tips">
+<a class="skip" href="#main">跳到内容</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">2027.1.26 – 2.1 · 新航 SQ · 6 天 4 晚 · 寒假</p>
+    <h1>新加坡<span class="dot">·</span>马尔代夫</h1>
+    <p class="lede">杭州出发 · 3 大 2 小 · 盛泰乐中央幻影 4 晚 · 快艇上岛</p>
+    <p class="howto">上方切换：行程 / 转机 / 马代 / 申报 / 清单 / 贴士</p>
+    <ul class="facts">
+      <li>⚠️ 1/25 周一晚去机场（01:20 起飞）</li>
+      <li>新加坡 / 马代 均免签</li>
+      <li>托运行李 25kg/人</li>
+    </ul>
+    <p class="weather"><b>天气</b>　马代 28–31℃ 旱季 · 新加坡 26–32℃ 湿热 · 室内冷气足带薄外套</p>
+  </div>
+  <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <circle cx="1120" cy="34" r="26" fill="#E5B368" opacity=".9"/>
+    <path d="M0 62 Q180 30 360 62 T720 62 T1080 62 T1440 62 L1440 120 L0 120 Z" fill="#1E6274" opacity=".7"/>
+    <path d="M0 84 Q180 56 360 84 T720 84 T1080 84 T1440 84 L1440 120 L0 120 Z" fill="#155064"/>
+    <path d="M0 102 Q180 80 360 102 T720 102 T1080 102 T1440 102 L1440 120 L0 120 Z" fill="#0B3745"/>
+  </svg>
+  <div class="seal" aria-hidden="true">马代</div>
+</header>
+
+<nav class="tabs" aria-label="行程导航">
+  <div class="tabs-inner" role="group" aria-label="切换页面">
+    <label id="tab-itin" for="r-itin">行程</label>
+    <label id="tab-sin" for="r-sin">转机</label>
+    <label id="tab-mv" for="r-mv">马代</label>
+    <label id="tab-entry" for="r-entry">申报</label>
+    <label id="tab-list" for="r-list">清单</label>
+    <label id="tab-tips" for="r-tips">贴士</label>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ================= 行程 ================= -->
+<section class="panel" id="panel-itin" role="tabpanel" aria-labelledby="tab-itin" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">总览</p>
+    <h2>时间轴 · 1/25 晚出发 → 2/1 凌晨回家</h2>
+  </header>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">航班</span><span>新航联程 4 段<small>行李直挂 · 杭州一次拿两段登机牌</small></span></h3>
+    <ul class="places">
+      <li class="place is-pick">
+        <div class="place-top"><span class="name">SQ839</span><span class="price">1/26 01:20 → 06:20</span></div>
+        <p class="what">杭州萧山 → 新加坡（A359 / B787）· <b>1/25 晚 22:00–22:30 到机场</b></p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">SQ432</span><span class="price">1/26 10:05 → 11:40</span></div>
+        <p class="what">新加坡 → 马累（A359）· 转机 3h45m（不出境）</p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">SQ437</span><span class="price">1/30 23:30 → 07:15+1</span></div>
+        <p class="what">马累 → 新加坡（A359）· 约 20:30 离岛</p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">SQ838</span><span class="price">1/31 19:25 → 2/1 01:00</span></div>
+        <p class="what">新加坡 → 杭州（A359 / B787）· 转机 12h10m（新加坡一日游）</p>
+      </li>
+    </ul>
+    <p class="alt"><b>行李</b><span class="chip">托运 25kg/人（5 人 125kg）</span><span class="chip">手提 7kg + 小包</span><span class="chip">含正餐 · 饮品</span></p>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">每天</span><span>节奏一览</span></h3>
+    <ul class="dishes">
+      <li class="dish"><b>1/25 周一</b><span>22:00–22:30 萧山机场（⚠️ 不是 1/26 白天！）→ 00:20 关柜</span></li>
+      <li class="dish"><b>1/26 周二</b><span>01:20 飞 → 06:20 新加坡（转机 3h45m）→ 11:40 马累 → 快艇 35–40 分钟 → 约 13:30–14:00 到岛 · 下午水上乐园 / 泳池 · 晚餐 The Sailhouse</span></li>
+      <li class="dish"><b>1/27 周三</b><span>水屋日：房间下水 / 儿童俱乐部（4–12 岁 09:00–18:00 免费）/ 漂流河 · 晚餐 Suan Bua 泰餐 / Acqua 意式</span></li>
+      <li class="dish"><b>1/28 周四</b><span>换沙屋（行李酒店搬）→ 沙滩挖沙 · 皮划艇 / 桨板 · 傍晚栈桥看魟鱼小鲨鱼</span></li>
+      <li class="dish"><b>1/29 周五</b><span>浮潜日（免费装备）· 可自费出海浮潜 / 海豚巡游 · 儿童俱乐部</span></li>
+      <li class="dish"><b>1/30 周六</b><span>12:00 退房 → 泳池 / 淋浴区继续玩 → 晚餐 → <b>20:30–21:00 快艇</b> → 23:30 SQ437</span></li>
+      <li class="dish"><b>1/31 周日</b><span>07:15 到新加坡 → <b>12h10m 转机（「转机」页详细方案）</b> → 19:25 SQ838 → 2/1 01:00 杭州</span></li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">费用</span><span>已锁定总价</span></h3>
+    <ul class="steps">
+      <li>机票 5,100 × 5 = <b>25,500</b>（新航团票）</li>
+      <li>酒店 22,600 + 900×2（儿童）+ 4,100（第三人加床）= <b>28,500</b></li>
+      <li>合计 <b>54,000 元</b>（10,800 / 人）· 另备 ¥2,000–4,000（保险 / 新加坡花销 / 小费 / 自费项目）</li>
+    </ul>
+    <p class="alt"><b>时区</b><span class="chip">马代比杭州慢 3 小时（航班时刻均为当地时间）</span></p>
+  </div>
+</section>
+
+<!-- ================= 转机 ================= -->
+<section class="panel" id="panel-sin" role="tabpanel" aria-labelledby="tab-sin" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">新加坡 · 樟宜 T3</p>
+    <h2>两段转机：去程 3h45m 不出境 · 回程 12h10m 一日游</h2>
+  </header>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">去程</span><span>06:20 到 → 10:05 飞<small>3h45m · 空侧转机，不入境</small></span></h3>
+    <ul class="steps">
+      <li>下机跟紫色 <b>Transfer</b> 牌走 → 看大屏找 SQ432 登机口 → <b>提前 40 分钟到登机口</b>（樟宜是登机口安检，提前 10–20 分钟关）</li>
+      <li>杭州值机确认：<b>两段登机牌一次拿齐 + 行李牌打 MLE</b>；没拿到就去 T3 转机柜台补</li>
+      <li>3h45m 怎么用：转机区早餐 → T3 <b>蝴蝶园</b> / 免费儿童游乐区 → 洗手间接水 → 登机口</li>
+      <li>❌ 不出去（星耀樟宜要入境，时间不够）；全程不用填 SGAC</li>
+      <li>红眼后娃太困：T3 转机区内 <b>Ambassador 转机酒店</b>按小时眯 1–2 小时</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">回程</span><span>07:15 到 → 19:25 飞<small>12h10m · 五选一</small></span></h3>
+    <p class="steps" style="margin-bottom:10px"><span style="display:block;padding-left:18px;position:relative"><span>入境前提：中国护照<b>免签 30 天</b> + 提前 3 天填 <b>SGAC</b>（「申报」页）；大件行李已直挂杭州，只带随身。</span></span></p>
+    <ul class="places">
+      <li class="place is-pick">
+        <div class="place-top"><span class="name">方案 1 · 市区半日游</span><span class="price">★ 推荐</span></div>
+        <p class="what">鱼尾狮 → 滨海湾花园 → 午餐 → 牛车水，全程约 6 小时</p>
+        <p class="tags"><span class="tag">经典地标</span><span class="tag-plain">打车为主</span></p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">方案 2 · 星耀樟宜 Jewel 半日</span><span class="price">最省心</span></div>
+        <p class="what">不进城：雨漩涡 + 森林谷 + Canopy Park + 商场，就在机场旁</p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">方案 3 · 樟宜免费新加坡之旅</span><span class="price">免费</span></div>
+        <p class="what">官方 2.5h 英文团，不出境，T3 转机区集合；可报 10:00 / 12:00 / 13:00 三班</p>
+      </li>
+      <li class="place">
+        <div class="place-top"><span class="name">方案 4 · 转机酒店补觉</span><span class="price">按小时</span></div>
+        <p class="what">红眼后太累：Ambassador 转机酒店睡到中午，下午机场玩</p>
+      </li>
+    </ul>
+  </div>
+
+  <h2 class="subhead">方案 1 详细行程 <small>市区半日 · 推荐</small></h2>
+  <ul class="steps">
+    <li><b>07:15</b> 落地 T3 → 入境（SGAC + 免签）→ <b>08:15</b> 出关</li>
+    <li>叫 <b>Grab 6 座</b>（⚠️ 普通出租车最多 4 名乘客）→ 滨海湾 20–25 分钟，约 S$25–35</li>
+    <li><b>08:45–09:30 鱼尾狮公园</b>（免费 · 24h）：8.6 米鱼尾狮 + 对岸金沙天际线，早上不晒</li>
+    <li><b>09:30–12:00 滨海湾花园</b>（沿步道或打车 5 分钟）
+      <ul class="steps" style="margin-top:6px">
+        <li>户外区<b>免费</b>：超级树、儿童花园（有戏水区）</li>
+        <li>温室收费：<b>花穹 + 云雾林</b> 成人 S$46 / 儿童（3–12 岁）S$32；<b>云雾林有 35 米室内瀑布 + 侏罗纪世界展（到 2027/5/30，娃爱恐龙）</b></li>
+        <li>馆内 23–25℃ 带薄外套；喷雾 10:00 / 12:00 / 14:00…；开放 09:00–21:00</li>
+        <li>⚠️ 出发前查官网闭馆日（每月一天检修）；1/31 周日 不在 2027 闭馆表里</li>
+      </ul>
+    </li>
+    <li><b>12:00–13:30 午餐 · 麦士威熟食中心</b>（牛车水，Maxwell 站 TE18）
+      <ul class="steps" style="margin-top:6px">
+        <li><b>天天海南鸡饭</b>：米其林必比登，10:00–19:30，<b>周一公休</b>（1/31 周日 ✅ 开）</li>
+        <li>备选：阿泰海南鸡饭 · 老伴豆花（11:00–15:00 / 17:30–19:30）· 真真粥品 · 金华鱼片米粉</li>
+        <li>无冷气 · 先找座再排队 · 餐盘送回回收点 · 备现金更顺</li>
+      </ul>
+    </li>
+    <li><b>13:30–15:00 牛车水</b>：佛牙寺、宝塔街买手信（南洋咖啡 / 咖椰酱 / 虎标药油 / 冰箱贴）· 珍珠坊商场</li>
+    <li><b>15:15</b> 打车回 T3（约 25 分钟）→ 15:45 到 → 出境安检 → 17:00 前到登机口</li>
+    <li><b>19:25</b> SQ838 起飞 → 2/1 01:00 杭州</li>
+  </ul>
+  <p class="alt"><b>加料选项</b><span class="chip">鸭子船（新达城，成人 S$43 / 儿童 S$33，中文场 10:30 · 11:30 · 12:30 · 15:00 · 16:30 · 17:30，1 小时水陆两栖）</span><span class="chip">摩天观景轮（165m，约 30 分钟，稳不晃）</span></p>
+  <p class="alt"><b>花费参考</b><span class="chip">Grab 3 程约 S$80–110</span><span class="chip">花园温室 5 人约 S$202</span><span class="chip">午餐约 S$40–70</span></p>
+  <p class="alt"><b>⚠️ 别买</b><span class="chip">肉干（林志源 / 美珍香）不能带回国，中国海关禁肉制品</span></p>
+
+  <h2 class="subhead">方案 2 详细 · 星耀樟宜 Jewel <small>最省心</small></h2>
+  <ul class="steps">
+    <li>入境后从 T3 步行 / Skytrain 到 <b>Jewel</b>（连着 T1，公共区<b>免费进</b>）</li>
+    <li><b>免费看</b>：<b>雨漩涡</b>（40 米，全球最高室内瀑布）、<b>森林谷</b>（约 2,000 棵树的梯田花园）</li>
+    <li><b>逛店</b>：B1 优衣库 / Donki / Charles & Keith；<b>L4 宝可梦中心</b>（娃爱）；L4 航空体验馆</li>
+    <li><b>玩（收费 · L5 Canopy Park）</b>：基础票约 S$8（奇幻滑梯 / 云雾碗 / 花卉园 / 绿雕走廊）；另有天悬桥、树篱迷宫、镜子迷宫、步行网 / 蹦跳网（套票另计）；<b>110cm 以上才能玩网和滑梯</b>，3–12 岁儿童票</li>
+    <li><b>吃</b>：亚坤咖椰吐司 · 松发肉骨茶 · 大食代美食城 · Shake Shack · Birds of Paradise 冰淇淋 · 珍宝海鲜辣椒蟹</li>
+    <li>时间：08:30 出关 → 09:00 到 Jewel → 早餐 / 逛 / 午餐 → <b>14:30 回 T3</b> → 出境 → 登机口</li>
+  </ul>
+
+  <h2 class="subhead">方案 3 · 免费新加坡之旅 <small>官方 2.5h 英文团</small></h2>
+  <ul class="steps">
+    <li>条件：转机 5.5–24h · 行李已直挂 · <b>不出境</b>先去 T3 转机区 2 楼（近 A1–A8）柜台报到（08:00–19:00，<b>提前 90 分钟</b>）· 官网可提前订</li>
+    <li>你能参加的班次（要求后续航班在结束之后）：<b>10:00 传统文化团</b>（14:30 后起飞 ✅）· <b>12:00 城市观光团</b>（16:30 后 ✅）· <b>13:00 新加坡河与滨海湾金沙团</b>（17:30 后 ✅）</li>
+    <li>15:00 圣淘沙团不行（要求 19:30 后起飞，你们 19:25 ✗）</li>
+  </ul>
+
+  <h2 class="subhead">方案 4 · 转机酒店补觉</h2>
+  <ul class="steps">
+    <li>T3 转机区内 <b>Ambassador Transit Hotel</b>（按小时 / 6h 计费）→ 睡到中午 → 转机区蝴蝶园 / 儿童区 → 19:25 航班</li>
+  </ul>
+</section>
+
+<!-- ================= 马代 ================= -->
+<section class="panel" id="panel-mv" role="tabpanel" aria-labelledby="tab-mv" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">马尔代夫 · 盛泰乐中央幻影</p>
+    <h2>Centara Mirage Lagoon Maldives</h2>
+  </header>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">酒店</span><span>基本信息</span></h3>
+    <ul class="steps">
+      <li>北马累环礁 Nakachchafushi 岛 · 2024 年 11 月新开 · 四星亲子岛 · 和隔壁 Centara Grand 组成「The Atollia」双岛（栈桥连通，餐厅共用）</li>
+      <li>机场快艇 <b>35–40 分钟</b>（快艇 24h 按航班调度）· 抵达日 13:00 前拿行李出到达厅找酒店柜台</li>
+      <li>房型：<b>2 晚 Mirage Overwater Villa with Jacuzzi</b>（60㎡ · 网床 + 按摩池 + 上下铺）+ <b>2 晚 Mirage Beachfront Room with Jacuzzi</b>（约 55㎡ · 露台按摩池 · 一楼出门即沙滩）</li>
+      <li><b>FB Plus</b>：三餐 + 每餐每人 2 杯饮品（含酒精 / 无酒精）· 双岛餐厅通用（Sailhouse 自助 / Suan Bua 泰餐 / Acqua 意式）· 餐标 15:00–12:00（1/26 午餐、1/30 晚餐按之前确认的执行）</li>
+      <li>5 人 1 间房（加床已确认）· 儿童 4–12 岁</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">玩</span><span>岛上免费 & 设施</span></h3>
+    <ul class="steps">
+      <li><b>水上乐园</b>：约 300 米漂流河（懒人河）+ 滑梯（Monsoon Rush）+ 戏水区 + 儿童泳池 + 主泳池</li>
+      <li><b>儿童俱乐部</b> 4–12 岁 · 09:00–18:00 免费托管 · E-Zone 12–18 岁 · <b>冰淇淋免费</b> · Candy Spa 自费</li>
+      <li>非机动水上运动免费：皮划艇 / 桨板 / 浮潜装备（Best Dives 小屋）· 泳池毛巾躺椅免费</li>
+      <li>⛵ 自费：出海浮潜 / 海豚巡游 / 水疗（上岛问前台）</li>
+      <li>浮潜一般（新岛珊瑚还小）→ <b>带水鞋</b>；栈桥附近能看到魟鱼和小鲨鱼；房间有成人+儿童救生衣</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">选房</span><span>房型 + 楼栋推荐<small>住客实拍/点评口径</small></span></h3>
+    <ul class="steps">
+      <li><b>水屋在 300 号段</b>（长栈桥 · 多数偏东看日出，住客晒过 <b>319 号</b>：日出侧无遮挡）</li>
+      <li><b>400 号段 = 日出泳池别墅</b>（短栈桥 · 如 425 房内看不到日出）· 泳池别墅全岛仅 9 间在栈桥顶端</li>
+      <li>全岛设施集中在<b>南部</b>（水上乐园 / 儿童俱乐部 / 主泳池 / 漂流河）；北部安静但远</li>
+      <li>👉 <b>水屋申请</b>：300 号段、<b>靠栈桥根部（离设施近）</b>、想看日出选<b>偏东侧</b>；别要栈桥最末端</li>
+      <li>👉 <b>沙屋申请</b>：<b>一楼 Beachfront</b>（出门即沙滩）、<b>靠近儿童俱乐部 / 主泳池 / 水上乐园</b>（岛南部）、远离主路</li>
+      <li>沙屋是一栋 4 户两层公寓：私密性一般，但带娃方便</li>
+      <li>可加价换 <b>Mirage Overwater Sunset Villa</b>（65㎡，24 间，朝西）——想要日落可邮件问</li>
+    </ul>
+    <div class="info" style="margin-top:10px">
+      <h3>选房邮件（发给代理/酒店即可）</h3>
+      <p style="font-size:13.5px;line-height:1.6">Subject: Room preference — Booking [确认号], arriving 26 Jan 2027, 5 guests (3 adults, 2 children)<br>
+      Hello, we are a family of 5 staying 26–30 Jan 2027 (2 nights Mirage Overwater Villa with Jacuzzi + 2 nights Mirage Beachfront Room with Jacuzzi). Please note: 1) Overwater villa in the <b>300s section, sunrise side, closer to resort facilities (not the far end of the jetty)</b>; 2) Beachfront room on the <b>ground floor</b>, near the Kids Club / main pool / water park; 3) Two children — please confirm bunk bed with safety rail. Thank you!</p>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3 class="slot"><span class="slot-chip">小贴士</span><span>岛上注意</span></h3>
+    <ul class="tips">
+      <li>上岛时前台确认 <b>1/30 离岛快艇班次</b>（约 20:30–21:00）</li>
+      <li>小费用美元零钞（$1–5）；马代海关禁带酒；度假村可刷卡</li>
+      <li>马代比杭州慢 3 小时，航班时间都是当地时间</li>
+      <li>浮潜穿救生衣、结伴；孩子全程看护，看潮汐与水流</li>
+      <li>防蚊 + reef-safe 防晒；1 月旱季几乎天天晴</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 申报 ================= -->
+<section class="panel" id="panel-entry" role="tabpanel" aria-labelledby="tab-entry" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">入境 · 全部免费</p>
+    <h2>护照 + IMUGA + SGAC 三件套</h2>
+  </header>
+  <div class="info-grid">
+    <div class="info">
+      <h3>护照（出发前检查）</h3>
+      <ul>
+        <li>5 本有效期 ≥ 6 个月</li>
+        <li><b>爸妈新护照号已更新到票面</b>，姓名拼写核对</li>
+        <li>首页照片存手机备份</li>
+      </ul>
+    </div>
+    <div class="info">
+      <h3>IMUGA 马尔代夫申报</h3>
+      <ul>
+        <li><b>抵达前 96 小时内</b>（1/22 中午后可填）</li>
+        <li>imuga.immigration.gov.mv（认准 .gov.mv）</li>
+        <li>5 人每人一份含儿童，家长可代填</li>
+        <li>需<b>邮箱 OTP 验证</b>；二维码存手机</li>
+        <li>2026/11 起改发电子旅游签 → 邮箱填常用</li>
+        <li>出境申报已取消（以官网为准）</li>
+      </ul>
+    </div>
+    <div class="info">
+      <h3>SGAC 新加坡入境卡</h3>
+      <ul>
+        <li><b>1/31 入境前 3 天内</b>填（1/28 后）</li>
+        <li>ICA 官网 / MyICA App · 免费</li>
+        <li>5 人每人一份，可代填</li>
+        <li>去程 1/26 不出境，不用填</li>
+      </ul>
+    </div>
+    <div class="info">
+      <h3>免签</h3>
+      <ul>
+        <li>新加坡：中新互免 <b>30 天</b></li>
+        <li>马尔代夫：中马互免 <b>30 天</b>（落地免费）</li>
+        <li>备查：回程机票、酒店订单</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 清单 ================= -->
+<section class="panel" id="panel-list" role="tabpanel" aria-labelledby="tab-list" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">出发前</p>
+    <h2>行前清单</h2>
+  </header>
+  <div class="progress"><span id="progress-text">0 / 0 已办</span><span class="bar"><i id="progress-bar"></i></span></div>
+
+  <h2 class="subhead">证件 & 文件</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" data-key="passport"><span class="ctext"><strong>5 本护照</strong> + 首页照片备份<em>有效期 ≥6 个月 · 票面护照号一致</em></span></label></li>
+    <li><label><input type="checkbox" data-key="docs"><span class="ctext"><strong>行程单 + 酒店 voucher + 快艇确认</strong><em>打印 + 手机截图双份</em></span></label></li>
+    <li><label><input type="checkbox" data-key="insurance"><span class="ctext"><strong>旅行保险</strong><em>含医疗 + 医疗运送 + 航班延误 + 行李 · 老人娃必买</em></span></label></li>
+    <li><label><input type="checkbox" data-key="contacts"><span class="ctext"><strong>存号码</strong><em>使馆 · 新航客服 · 酒店 · 代理联系人</em></span></label></li>
+  </ul>
+
+  <h2 class="subhead">手机 & 电子</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" data-key="checkin"><span class="ctext"><strong>新航 App 网上值机 + 选座</strong><em>起飞前 48h 开 · 5 人坐一起</em></span></label></li>
+    <li><label><input type="checkbox" data-key="roam"><span class="ctext"><strong>国际漫游 / eSIM 流量包</strong><em>新加坡 + 马尔代夫</em></span></label></li>
+    <li><label><input type="checkbox" data-key="powerbank"><span class="ctext"><strong>充电宝（随身，不托运）</strong> + 英标 G 型插头 ×3 + 小插排</span></label></li>
+    <li><label><input type="checkbox" data-key="camera"><span class="ctext"><strong>手机防水袋</strong> + 相机 / GoPro</span></label></li>
+  </ul>
+
+  <h2 class="subhead">行李</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" data-key="swim"><span class="ctext"><strong>泳衣 ×2 / 人 · 泳镜 · 水母衣</strong> + 沙滩玩具</span></label></li>
+    <li><label><input type="checkbox" data-key="shoes"><span class="ctext"><strong>水鞋</strong><em>岛上浮潜/礁石必备（岛上买不到）</em></span></label></li>
+    <li><label><input type="checkbox" data-key="sun"><span class="ctext"><strong>reef-safe 防晒霜 · 晒后修复 · 宽檐帽 · 墨镜 · 驱蚊液</strong></span></label></li>
+    <li><label><input type="checkbox" data-key="cloth"><span class="ctext"><strong>薄外套 / 长裤</strong><em>飞机和新加坡冷气很足</em></span></label></li>
+    <li><label><input type="checkbox" data-key="meds"><span class="ctext"><strong>儿童药</strong><em>退烧药 · 耳温枪 · 肠胃药 · 口服补液盐 · 创可贴 · 晕船药</em></span></label></li>
+    <li><label><input type="checkbox" data-key="kid"><span class="ctext"><strong>娃的：零食 · 贴纸书/玩具 · 水杯 · 小毯子</strong></span></label></li>
+  </ul>
+
+  <h2 class="subhead">钱</h2>
+  <ul class="checklist">
+    <li><label><input type="checkbox" data-key="usd"><span class="ctext"><strong>美元现金 $150–300</strong><em>$1/$5 零钞 · 小费</em></span></label></li>
+    <li><label><input type="checkbox" data-key="card"><span class="ctext"><strong>Visa / Master 信用卡 ×2</strong> + 少量新币（或支付宝）</span></label></li>
+    <li><label><input type="checkbox" data-key="spare"><span class="ctext"><strong>预算外备 ¥2,000–4,000</strong><em>保险 · 新加坡花销 · 小费 · 自费项目</em></span></label></li>
+  </ul>
+
+  <h2 class="subhead">⚠️ 别带 / 别买</h2>
+  <ul class="tips">
+    <li>新加坡、马代<b>严禁电子烟</b>，别带</li>
+    <li>充电宝、锂电池<b>只能随身</b></li>
+    <li>随身液体 ≤100ml</li>
+    <li>新加坡<b>肉干（林志源/美珍香）不能带回杭州</b>，中国海关禁肉制品</li>
+  </ul>
+</section>
+
+<!-- ================= 贴士 ================= -->
+<section class="panel" id="panel-tips" role="tabpanel" aria-labelledby="tab-tips" tabindex="0">
+  <header class="day-head">
+    <p class="day-date">记住这几条</p>
+    <h2>贴士 & 应急</h2>
+  </header>
+  <ul class="tips">
+    <li><b>1/25（周一）晚 22:00–22:30 到萧山机场</b>——SQ839 是 1/26 凌晨 01:20 起飞，别记成 1/26 白天。提前叫好车（凌晨打车难）</li>
+    <li>5 人打车叫 <b>Grab 6 座</b>（普通出租最多 4 名乘客）</li>
+    <li>马代比杭州慢 3 小时；新加坡与杭州同区</li>
+    <li>1/31 回新加坡后，<b>起飞前 2.5 小时回机场</b>（16:45 前到 T3）</li>
+    <li>新加坡紧急：999（警察）/ 995（火警救护）；马代 119（警察消防）/ 102（救护）</li>
+    <li>新加坡 1/31 周日：牛车水、麦士威熟食中心营业（天天海南鸡饭周一才休）</li>
+    <li>出发前一周：再看一眼官方公告（免签政策 / 花园闭馆 / IMUGA 规则）</li>
+  </ul>
+  <h2 class="subhead">清单记忆</h2>
+  <ul class="dishes">
+    <li class="dish"><b>IMUGA</b><span>1/22 中午后填（5 人）· imuga.immigration.gov.mv</span></li>
+    <li class="dish"><b>SGAC</b><span>1/28 后填（5 人）· ICA 官网 / MyICA</span></li>
+    <li class="dish"><b>值机选座</b><span>1/24–1/25 · 新航 App 48h 前开</span></li>
+    <li class="dish"><b>选房邮件</b><span>本周内发 · 300 段日出水屋 + 一楼沙滩房近儿童俱乐部</span></li>
+  </ul>
+</section>
+
+<footer class="foot">
+  <p>2027.1.26–2.1 · 新加坡 · 马尔代夫 · 信息 2026-12 版 · 门票/时间以官方当天为准</p>
+  <p>祝一路顺风 🌴（要改内容告诉我）</p>
+</footer>
+</main>
+
+<script>
+(function(){
+  var radios = Array.prototype.slice.call(document.querySelectorAll('.tab-radio'));
+  var byTab = {};
+  radios.forEach(function(r){ byTab[r.dataset.tab] = r; });
+  function syncHash(){
+    var cur = radios.filter(function(r){ return r.checked; })[0];
+    if (cur && cur.dataset.tab) {
+      try { history.replaceState(null, '', '#' + cur.dataset.tab); } catch(e){}
+    }
+  }
+  radios.forEach(function(r){
+    r.addEventListener('change', function(){ syncHash(); window.scrollTo(0, 0); });
+  });
+  if (location.hash) {
+    var k = location.hash.slice(1);
+    if (byTab[k]) byTab[k].checked = true;
+  }
+  var KEY = 'mv-trip-2027-checks';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){}
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.checklist input[type="checkbox"]'));
+  var txt = document.getElementById('progress-text');
+  var bar = document.getElementById('progress-bar');
+  function update(){
+    var n = boxes.filter(function(b){ return b.checked; }).length;
+    if (txt) txt.textContent = n + ' / ' + boxes.length + ' 已办';
+    if (bar) bar.style.width = (boxes.length ? (n / boxes.length * 100) : 0) + '%';
+  }
+  boxes.forEach(function(b){
+    b.checked = !!saved[b.dataset.key];
+    b.addEventListener('change', function(){
+      saved[b.dataset.key] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){}
+      update();
+    });
+  });
+  update();
+})();
+</script>
+</body>
+</html>
